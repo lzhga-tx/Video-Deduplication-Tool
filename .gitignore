@@ -1,0 +1,151 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Windows
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# PowerShell
+*.ps1~
+*.ps1xml~
+*.psm1~
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs/
+*.log
+
+# Video files
+原始素材/
+预处理素材/
+成品素材/
+
+# FFmpeg
+ffmpeg/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Package manager
+node_modules/
+pip-wheel-metadata/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+tmp/
+temp/
+
+# Testing
+coverage/
+.pytest_cache/
+.tox/
+
+# Documentation
+build-docs/
+docs/_build/
+
+# Local configuration
+config.local.json
+
+# Debug
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+
+# Executable files
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Compressed files
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.rar
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Lock files
+package-lock.json
+yarn.lock
+poetry.lock
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# PowerShell transcript files
+*.transcript.txt
+
+# FFmpeg logs
+ffmpeg.log
+
+# Video processing logs
+视频处理.log
+
+# Test files
+test_project.py
+batch_process_ascii.ps1
+
+# Build artifacts
+build/
+dist/
